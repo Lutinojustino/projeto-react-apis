@@ -6,7 +6,7 @@ import { ErrorPage } from '../pages/errorPage/ErrorPage'
 
 export const Router = () => {
   return(
-    <BrowserRouter>
+    <BrowserRouter basename={process.env.PUBLIC_URL}>
       <Routes>
         <Route index element={<HomePage/>}/>
         <Route path={`/pokedex`} element={<PokedexPage/>}/>
